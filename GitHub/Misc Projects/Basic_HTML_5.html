@@ -1,10 +1,44 @@
 <!DOCTYPE html>
-	<body>
+
+<head>
 	<link rel="stylesheet" type="text/css" href="Basic_CSS_2.css">
-	<p>This text should be in accordance with Basic CSS 2.</p>
-	<p>We should see results Soon&trade;</p>
-	<h3>Entities are the way to write special and restricted characters.  They are accessed via special written combinations of charaters, or by their location in a hex or decimal format.</h3>
+	<script src="javascript/simple.js" defer></script>
+</head>
+
+<body>
+	<p class="fade-in">This text should be in accordance with Basic CSS 2.</p>
+	<p class="fade-in">We should see results Soon&trade;</p>
+	<h3>Entities are the way to write special and restricted characters. They are accessed via special written
+		combinations of charaters, or by their location in a hex or decimal format.</h3>
 	<h3>Honestly, make use of https://www.w3schools.com/charsets/ref_utf_number_forms.asp to find them.</h3>
 	<h1>This text will have a spooky shadow!</h1>
-	</body>
+	<br>
+	<a href="http://www.xkcd.com" target="_blank">Click to go somewhere better.</a>
+	<br>
+	<form>
+		<label for="phone">Phone Number</label> <br>
+		<input type="text" id="phone" value="">
+		<input type="submit" onclick="validateForm()" value="Submit">
+	</form>
+	<br>
+	<button class="open-button" onclick="openForm()">Open Contact Form</button>
+
+	<div class="form-popup" id="myForm" style="display:none">
+		<form action="/action_page.php" class="form-container">
+			<h1>We've Ben trying to reach u about yor car'z extended warante</h1>
+
+			<label for="SSN"><b>SSN Pls</b></label>
+			<input type="text" placeholder="Enter SSN" name="SSN" required>
+
+
+			<label for="pwd"><b>Password</b></label>
+			<input type="password" placeholder="Enter Password" name="pwrd" required>
+
+
+			<button type="submit" clas="btn">Give Us Yur ID</button>
+			<button type="button" class="btn cancel" onclick="threatClosed()">Close</button>
+		</form>
+	</div>
+</body>
+
 </html>
