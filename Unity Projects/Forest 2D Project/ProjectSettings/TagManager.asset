@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Ladders
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Cyclorama
+    uniqueID: 636170981
+    locked: 0
+  - name: Back Trees
+    uniqueID: 1902268387
+    locked: 0
+  - name: Front Trees
+    uniqueID: 4013270283
+    locked: 0
+  - name: Background
+    uniqueID: 1020791557
+    locked: 0
+  - name: Foreground
+    uniqueID: 2496040541
+    locked: 0
+  - name: Extreme Fore
+    uniqueID: 233150751
+    locked: 0
+  m_RenderingLayers:
+  - Default
