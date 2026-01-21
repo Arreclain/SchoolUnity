@@ -8,12 +8,12 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - Ground
   - Ladders
-  - 
+  - World Confiner
   - 
   - 
   - 
@@ -52,6 +52,12 @@ TagManager:
     locked: 0
   - name: Background
     uniqueID: 1020791557
+    locked: 0
+  - name: Ladders
+    uniqueID: 3601219653
+    locked: 0
+  - name: Player
+    uniqueID: 3795818427
     locked: 0
   - name: Foreground
     uniqueID: 2496040541

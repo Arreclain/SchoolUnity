@@ -54,12 +54,13 @@ public class Player : MonoBehaviour
     //This function checks if the player is on a ladder and allows for upward movement.
     private void Climb()
     {
-        bool onLadder = body2D.IsTouchingLayers(LayerMask.GetMask("Ladders"));
+        bool onLadder = myBoxCollider.IsTouchingLayers(LayerMask.GetMask("Ladders"));
 
         //Console.WriteLine("Entered Climbing function.");
         
         if (onLadder)
         {
+            //Debug.Log("On ladder");
             //Console.WriteLine("Entered climbing if statement.");
             body2D.gravityScale = 0f;
             float controlThrow = CrossPlatformInputManager.GetAxis("Vertical");
